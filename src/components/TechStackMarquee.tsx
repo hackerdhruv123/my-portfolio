@@ -40,6 +40,36 @@ const techStack = [
     icon: "",
     color: "bg-purple-600",
   },
+  {
+    name: "Git",
+    category: "tool",
+    icon: "/tech-icons/git.svg",
+    color: "bg-orange-600",
+  },
+  {
+    name: "GitHub",
+    category: "tool",
+    icon: "/tech-icons/github.svg",
+    color: "bg-gray-800",
+  },
+  {
+    name: "Node.js",
+    category: "runtime",
+    icon: "/tech-icons/nodejs.svg",
+    color: "bg-green-600",
+  },
+  {
+    name: "Express.js",
+    category: "framework",
+    icon: "/tech-icons/express.svg",
+    color: "bg-gray-600",
+  },
+  {
+    name: "React.js",
+    category: "framework",
+    icon: "/tech-icons/react.svg",
+    color: "bg-cyan-500",
+  },
 ];
 
 

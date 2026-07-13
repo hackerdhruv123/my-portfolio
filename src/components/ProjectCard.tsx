@@ -13,6 +13,7 @@ export type ProjectCardProps = {
   projectDemoImage?: string;
   projectTitle: string;
   projectDescription: string;
+  highlights?: string[];
   projectTags: ProjectTag[];
   liveLink?: string;
   repoLink?: string;
@@ -22,6 +23,7 @@ const ProjectCard = ({
   projectDemoImage,
   projectTitle,
   projectDescription,
+  highlights,
   projectTags,
   liveLink,
   repoLink,
@@ -50,6 +52,19 @@ const ProjectCard = ({
           <p className="font-(family-name:--font-ubuntu) text-sm dark:text-white/70 text-black/70 leading-relaxed">
             {projectDescription}
           </p>
+          {highlights && highlights.length > 0 && (
+            <ul className="mt-3 space-y-1.5">
+              {highlights.map((point, i) => (
+                <li
+                  key={i}
+                  className="flex items-start gap-2 text-sm dark:text-white/60 text-black/60 font-(family-name:--font-ubuntu) leading-relaxed"
+                >
+                  <span className="mt-1.5 shrink-0 w-1.5 h-1.5 rounded-full bg-current opacity-50" />
+                  {point}
+                </li>
+              ))}
+            </ul>
+          )}
         </div>
 
         <div className="flex flex-wrap gap-2 mb-6">

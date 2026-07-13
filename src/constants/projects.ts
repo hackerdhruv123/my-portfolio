@@ -2,47 +2,45 @@ import { ProjectCardProps } from "@/components/ProjectCard";
 
 export const projects: ProjectCardProps[] = [
   {
-    projectDemoImage: "/projects/project_one.jpeg",
-    projectTitle: "draftdb",
+    projectTitle: "Dashboard – Admin Dashboard",
     projectDescription:
-      "DraftDB is a modern, visual database schema designer that enables developers to create tables, define properties, and establish relationships through an intuitive interactive interface.",
-    projectTags: [
-      { name: "Next.js", icon: "IconBrandNextjs" },
-      { name: "TypeScript", icon: "IconBrandTypescript" },
-      { name: "Tailwind CSS", icon: "IconBrandTailwind" },
-      { name: "React Flow", icon: "IconWorkflow" },
-      { name: "React", icon: "IconBrandReact" },
-      { name: "Zustand", icon: "IconDatabase" },
+      "A responsive admin dashboard with a modern UI and reusable React components, featuring interactive analytics cards, charts, tables, and layouts.",
+    highlights: [
+      "Built a responsive admin dashboard with a modern UI and reusable React components.",
+      "Developed interactive analytics cards, charts, tables, and dashboard layouts.",
+      "Implemented responsive design using Tailwind CSS for desktop and mobile devices.",
+      "Focused on clean component architecture and optimized frontend performance.",
     ],
-    liveLink: "https://draftdb.vercel.app/",
-    repoLink: "https://github.com/TheSoumenMondal/draftdb",
+    projectTags: [
+      { name: "React.js", icon: "IconBrandReact" },
+      { name: "JavaScript", icon: "IconBrandJavascript" },
+      { name: "Tailwind CSS", icon: "IconBrandTailwind" },
+      { name: "Vite", icon: "IconBolt" },
+    ],
+    liveLink: undefined,
+    repoLink: "https://github.com/dhruv4680",
   },
   {
-    projectDemoImage: "/projects/project_two.jpeg",
-    projectTitle: "picode",
+    projectTitle: "AnyForm – Full Stack Form Builder",
     projectDescription:
-      "picode is a beautifully designed, modern code snippet generation tool that allows users to create unlimited code snippets in various programming languages for free.",
+      "A production-ready full-stack form builder with secure authentication, relational data management, and a scalable monorepo architecture.",
+    highlights: [
+      "Developed a production-ready full-stack form builder with secure authentication.",
+      "Integrated PostgreSQL using Drizzle ORM for relational data management.",
+      "Implemented email authentication, session management, and protected routes using Better Auth.",
+      "Built a scalable monorepo architecture using TurboRepo with separate web, API, and database packages.",
+    ],
     projectTags: [
-      { name: "React", icon: "IconBrandReact" },
       { name: "Next.js", icon: "IconBrandNextjs" },
       { name: "TypeScript", icon: "IconBrandTypescript" },
-      { name: "Tailwind CSS", icon: "IconBrandTailwind" },
+      { name: "PostgreSQL", icon: "IconDatabase" },
+      { name: "Drizzle ORM", icon: "IconDatabase" },
+      { name: "Better Auth", icon: "IconShield" },
+      { name: "Express.js", icon: "IconServer" },
+      { name: "tRPC", icon: "IconBolt" },
+      { name: "TurboRepo", icon: "IconPackage" },
     ],
-    liveLink: "https://picode-sand.vercel.app",
-    repoLink: "https://github.com/TheSoumenMondal/picode",
-  },
-  {
-    projectDemoImage: "/projects/project_three.jpeg",
-    projectTitle: "bgclick",
-    projectDescription:
-      "bgclick is a collection of beautiful, high quality modern css background patterns that are free to use in your projects. It provides a wide range of customizable background patterns that can be easily integrated into any web design.",
-    projectTags: [
-      { name: "React", icon: "IconBrandReact" },
-      { name: "Next.js", icon: "IconBrandNextjs" },
-      { name: "TypeScript", icon: "IconBrandTypescript" },
-      { name: "Tailwind CSS", icon: "IconBrandTailwind" },
-    ],
-    liveLink: "https://bgclick-xi.vercel.app/",
-    repoLink: "https://github.com/TheSoumenMondal/bgclick",
+    liveLink: undefined,
+    repoLink: "https://github.com/dhruv4680",
   },
 ];

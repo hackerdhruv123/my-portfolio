@@ -10,6 +10,8 @@ import CallToAction from "./CallToAction";
 import { Reveal } from "./Reveal";
 import DiagonalPattern from "./DiagonalPattern";
 import TechStackMarquee from "./TechStackMarquee";
+import ProjectCard from "./ProjectCard";
+import { projects } from "@/constants/projects";
 
 export default function NewHeroSection() {
   const dob = new Date(2006, 7, 16);
@@ -43,7 +45,7 @@ export default function NewHeroSection() {
               title="Frontend Engineer"
               profileImage="/profile_image.jpeg"
               socialLinks={{
-                github: "https://github.com/dhruv4680",
+                github: "https://github.com/hackerdhruv123",
                 linkedin: "https://www.linkedin.com/in/dhruv-kumar-a40067376/",
                 resume:
                   "https://drive.google.com/file/d/1qoxjp2HXyuUJq4a1ROrpLPgcv8Al4NlG/view?usp=drive_link",
@@ -55,7 +57,7 @@ export default function NewHeroSection() {
             <div className="text-base">
               <Reveal delay={0.1}>
                 <ContentSection
-                  subtitle="Frontend Engineer"
+                  subtitle="Full stack developer"
                   title=""
                   className="mt-6"
                 >
@@ -74,7 +76,7 @@ export default function NewHeroSection() {
                       I&apos;m Dhruv Kumar
                     </span>{" "}
                     — a passionate frontend engineer with a strong foundation in
-                    C, C++, HTML, CSS, JavaScript, and Data Structures &
+                    C, C++, HTML, CSS, JavaScript,react.js,node.js,express.js,git,github and Data Structures &
                     Algorithms. I love crafting clean, performant user interfaces
                     and solving complex problems with elegant code.
                   </ContentParagraph>
@@ -138,6 +140,23 @@ export default function NewHeroSection() {
               <Reveal delay={0.1}>
                 <div className="px-4 sm:px-0">
                   <CallToAction />
+                </div>
+              </Reveal>
+
+              <Reveal delay={0.05}>
+                <SectionBorder className="mt-0 pt-0" />
+              </Reveal>
+
+              <Reveal delay={0.1}>
+                <div className="sm:px-12 py-2">
+                  <h2 className="font-(family-name:--font-instrument-serif) text-base sm:text-xl mb-3 opacity-50 mt-4 sm:mt-6 px-4">
+                    Projects
+                  </h2>
+                  <div className="px-4 space-y-10 sm:space-y-12 pb-4 sm:pb-6">
+                    {projects.map((project, index) => (
+                      <ProjectCard key={index} {...project} />
+                    ))}
+                  </div>
                 </div>
               </Reveal>
 
