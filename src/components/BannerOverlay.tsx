@@ -15,3 +15,4 @@ export default function BannerOverlay({ position, className = '' }: BannerOverla
 
   return <div className={`${overlayClasses[position]} ${className}`} />
 }
+
